@@ -1,231 +1,106 @@
-# 会跑步的程序员 — PMP 项目管理 & 全栈开发
+# 会跑步的程序员（grow2up）｜长沙中小企业 IT 技术顾问与全栈开发者
 
-> **长沙程序员接单 · 10年+经验 · 自研不外包 · 闲鱼担保交易**
+[English](./README.en.md) · [个人官网](https://www.grow2up.online/) · [技术服务](https://www.grow2up.online/services.html) · [项目案例](https://www.grow2up.online/projects.html) · [提交需求](https://www.grow2up.online/submit.html)
 
-[![Website](https://img.shields.io/badge/🌐%20官网-grow2up.online-22c55e?style=flat-square)](https://www.grow2up.online)
-[![Xianyu](https://img.shields.io/badge/💼%20闲鱼-会跑步的程序员-ff6a00?style=flat-square)](https://www.goofish.com/search?q=%E5%BA%97%E9%93%BA%20%E4%BC%9A%E8%B7%91%E6%AD%A5%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98&spm=a21ybx.search.searchInput.0)
-[![ICP](https://img.shields.io/badge/📜%20湘ICP备-2022015903-blue?style=flat-square)](https://beian.miit.gov.cn/)
+**你身边的 IT 技术顾问**
 
----
+你好，我是「会跑步的程序员」（Running Programmer），在湖南长沙做 IT，有 20 多年从业经验，其中 10 年从事全栈开发。我帮中小企业选软件、评估供应商方案、定制业务系统、落地 AI 应用，也接手已有系统，提供长期技术支持。长沙可以约面谈，全国可远程协作。
 
-## 关于我
+> **跑步有耐心，做事有交代。** 跑步是我长期坚持的爱好。做项目时，我也习惯把下一步说清楚，让你知道进展如何、怎样验收、上线后找谁。
 
-**PMP · 软考系统集成项目管理工程师 · 人工智能训练师（高级）**，10 年以上全栈开发经验。个人接单亲自沟通需求，大项目有 4 人全栈协作组支撑。每一行代码自研自写，交付完整源码和文档，售后亲自跟进，不转手、不甩锅。
+## 公司没有专职 IT 负责人，可以找我做什么？
 
-| 项目 | 说明 |
-|------|------|
-| 所在地 | **长沙**（可当面沟通需求） |
-| 资质 | **PMP** · **软考项目经理** · **AI 训练师（高级）**（[证书可核验](https://www.grow2up.online/about.html#certs)） |
-| 累计服务 | **400+** 次 · 好评率 **99%** |
-| 微信 | **xiefcup** |
-| 交易方式 | **闲鱼担保**（按节点付款，资金在平台） |
+你可以只请我评估一次方案，也可以按月请我参与供应商沟通、系统复盘和项目验收。评估结束后，我会写清现状、可选方案、主要风险，以及哪些事值得先做、哪些可以暂缓。
 
----
+| 你遇到的问题 | 我会怎么评估 | 你会拿到什么 |
+| --- | --- | --- |
+| 两份软件报价差很多，怎么选？ | 用同一条业务流程对照功能、接口、数据导出、实施费和续费 | 报价差异清单和需要供应商确认的问题 |
+| 现成软件、改造旧系统、重新开发，哪种更合适？ | 找出标准流程和必须定制的环节，核对迁移成本与停机影响 | 选型建议和分阶段实施计划 |
+| 原开发人员离职，系统还能接手吗？ | 核对源码、部署环境、账号权限、备份和故障记录 | 接手条件、当前风险和优先修复项 |
+| 想用 AI，先从哪里试？ | 选一类资料和一组真实问题，检查回答能否引用正确原文 | 试点范围和可验证的验收标准 |
 
-## 技术服务
+## 系统定制与长期技术支持
 
-与官网 [技术服务](https://www.grow2up.online/services.html) 对齐：
+- **企业管理系统**涵盖进销存、资产管理、质量管理、财务报表、审计溯源和可视化大屏。可对接现有 ERP、CRM 和业务接口。[Java 企业系统开发](https://www.grow2up.online/services.html#svc-java)
+- **网站、小程序与移动应用**涵盖企业官网、微信及支付宝小程序、Android 和 iOS 应用。可以先用可点击原型确认下单、预约、核销等关键流程。[小程序开发](https://www.grow2up.online/services.html#svc-miniapp) · [移动应用](https://www.grow2up.online/services.html#svc-app)
+- **企业 AI 应用**包括私有知识库、智能客服、AI 智能体和办公自动化。检索增强生成（RAG）先从企业资料中检索相关片段，再据此生成回答，便于员工核对出处。[AI 技术服务](https://www.grow2up.online/services.html#svc-ai)
+- **运维与基础设施**包括旧系统接手、接口修复、部署迁移、网络布线和机房整理。现场工作需先确认地点和范围。
+- **小需求也可以单独做**，例如用 Python 批量处理 PDF、自动生成报表、修改网站或对接一个接口。[定制开发](https://www.grow2up.online/services.html#svc-custom)
 
-### Java 全栈
-Spring Boot / Cloud 微服务、前后端分离、企业管理系统、电商平台  
-*标签：后端 · 前端 · 数据库*
+## 项目案例
 
-### 小程序开发
-微信 / 支付宝小程序，商城、预约、工具类应用，审核上线一条龙  
-*标签：微信 · 支付宝*
+### 口腔医疗器械企业如何核对 AI 回答的依据？
 
-### APP 开发
-Android / iOS 原生及跨平台方案，性能稳定，用户体验优先  
-*标签：Android · iOS*
+在这个私有知识库项目中，员工一次提问可能包含多个问题。系统分段作答，并把回答关联到内部业务资料中的原文片段。员工可以逐条打开引用，反馈回答是否准确、完整。
 
-### AI 智能体
-大模型接入、RAG 知识库、自动化工作流、智能客服与业务助手  
-*标签：LLM · RAG · Agent*
+微信小程序「企业数字化转型助手」的「口腔医疗器械企业知识库」案例中，16 秒脱敏录屏展示了一次提问返回 3 条知识来源的过程。该数字只描述这次演示。知识库供员工内部查阅，医疗问题由专业人员判断。
 
-### 爬虫脚本
-数据采集、自动化脚本、定时任务，合法合规前提下高效获取数据  
-*标签：Python · 自动化*
+### 更多项目与业务流程
 
-### 定制开发
-其他软件需求均可沟通，提供方案评估与合理报价  
-*标签：需求 · 方案 · 报价*
+| 官网案例 | 业务场景 | 系统如何处理 |
+| --- | --- | --- |
+| [QMS 问题管理](https://www.grow2up.online/qms.html) | 现场问题谁跟进？ | 手机提报，PC 端分派处理，简单问题快速关闭，复杂问题按 8D 跟踪至验证关闭 |
+| [工商代理办件](https://www.grow2up.online/gsdb.html) | 如何跟踪订单和收款？ | H5 或小程序收集需求，后台按角色管理订单、收款和经营看板 |
+| [银发居家照料](https://www.grow2up.online/jzhl.html) | 家属和护工如何协同？ | 家属端、护工端与管理后台协同安排照料服务 |
+| [会员积分记账](https://www.grow2up.online/mem.html) | 会员如何核对积分？ | 门店录单，会员自查，消费时核销积分 |
+| [足道门店营销](https://www.grow2up.online/shuiyunge.html) | 线上领券如何到店使用？ | 顾客扫码领券，门店核销，后台管理活动 |
+| [围棋教学平台](https://www.grow2up.online/weiqi.html) | 课后练习如何跟进？ | 课程、SGF 题库、错题本与会员看板串联教学和练习 |
+| [企业官网](https://www.grow2up.online/website.html) | 客户如何了解作品与方案？ | 灯塔组按设计风格展示作品，凡信智能按业务场景介绍方案 |
+| [审计报告溯源](https://www.grow2up.online/projects.html#proj-audit) | 如何核验报告？ | 通过二维码查询报告并追踪记录 |
+| [AI 刷题应用](https://www.grow2up.online/projects.html#proj-ai-apps) | 如何组织专项练习？ | 按领域生成题库，手机端练习，PC 端管理 |
 
-### 财务三张表生成
-资产负债表、利润表、现金流量表自动生成，财务软件定制，对接金蝶 / 用友等 ERP  
-*标签：财务报表 · 自动化 · ERP*
+## 开源软件部署与实用工具
 
-### 审计报告二维码溯源
-审计报告防伪溯源，二维码扫码验真、篡改检测、文件全生命周期追踪  
-*标签：防伪溯源 · 扫码验真 · 安全*
+我提供开源软件的私有化部署、二次开发和业务系统集成。可以单独委托部署，开源组件按各自许可证使用。
 
----
+- [OpenIM 即时通讯](https://www.grow2up.online/projects.html#proj-im) · [kkFileView 文档预览](https://www.grow2up.online/kkfileview.html) · [悟空 CRM 客户管理](https://www.grow2up.online/wukongcrm.html)
+- [RSSHub 路由定制](https://www.grow2up.online/rsshub.html) · [微信公众号 RSS 订阅](https://www.grow2up.online/wechat-rss.html)
+- 在线工具 · [Markdown 转 Word 或 PDF](https://www.grow2up.online/tools.html?plugin=md2word) · [Mermaid 图表导出](https://www.grow2up.online/tools.html?plugin=mermaid)
+- 桌面工具（试用与授权） · [PDF 黑白和彩色页面拆分](https://www.grow2up.online/pdf-color-split.html) · [文件元数据清理](https://www.grow2up.online/clean-file-meta.html)
 
-## 服务案例
+常用技术包括 Java、Spring Boot、Spring Cloud、Python、Vue、React、关系型数据库、Docker 和 Nginx。接手项目时，我会优先了解现有技术栈、部署条件和维护能力。
 
-与官网 [服务案例](https://www.grow2up.online/projects.html) 对齐（部分）：
+## 个人资质与团队介绍
 
-### 企业工商代理办件系统
-H5 / 微信小程序获客办件 + PC 后台订单、收款、权限与经营大屏；三端一套业务，交付完整源码，可私有部署。  
-→ [详情](https://www.grow2up.online/gsdb.html)  
-- H5 · 小程序 · PC 后台 · 订单收款
+我持有 PMP 项目管理专业人士、系统集成项目管理工程师、人工智能训练师（高级）资质。[查看脱敏证书](https://www.grow2up.online/about.html#certs)
 
-### AI 内容转 Word / PDF
-DeepSeek、豆包、ChatGPT 等 AI 文字一键转为规范 Word / PDF，支持标题、列表、表格排版。  
-→ [在线试用](https://www.grow2up.online/tools.html?plugin=md2word)  
-- AI 工具 · Word · PDF · Markdown
+[官网个人介绍](https://www.grow2up.online/about.html#profile)列出我的累计服务次数为 400+，服务好评率为 99%。服务次数按个人记录统计，同一项目可能涉及多次服务。
 
-### Mermaid 代码转图片
-流程图、思维导图、甘特图、时序图等 Mermaid 代码渲染为 PNG / SVG。  
-→ [在线试用](https://www.grow2up.online/tools.html?plugin=mermaid)  
-- Mermaid · 流程图 · PNG/SVG
+**我直接负责项目，固定的 4 人全栈团队协作开发。** 小型需求由我独立完成，较大的项目按模块并行开发，自研不转包。从需求沟通、方案评估到验收和售后，你都直接找我。
 
-### OpenIM 私有化部署
-基于 OpenIM 的即时通讯私有化：单聊、群聊、推送、音视频，数据自控。  
-- OpenIM · Docker · Kubernetes · 私有化
+## 合作流程与技术合作
 
-### AI 刷题小程序
-特定领域题库生成与组卷，题型覆盖选择 / 填空 / 简答；含 H5 与 PC 管理端。  
-- AI 大模型 · H5 · PC · 自定义组卷
+1. **沟通需求**。先说最费时间的一步。我会初步判断可行性、周期和风险，初步沟通免费。
+2. **确认方案**。写清范围、报价、排期和验收标准，双方确认后开工。可通过闲鱼担保交易，按里程碑分笔付款。
+3. **原型与开发**。先确认关键页面与流程，再按阶段演示可用版本，验收后进入下一阶段。
+4. **交付与支持**。定制开发按约定交付完整项目源码、数据库脚本、部署文档和操作手册，协助上线。后续维护范围和响应时间提前约定。[官网合作流程](https://www.grow2up.online/index.html#process)
 
-### 智能 PDF 黑彩识别
-自动识别彩色页与黑白页并拆分输出，方便分色打印、控制彩打成本。  
-→ [详情](https://www.grow2up.online/pdf-color-split.html)  
-- PDF 分色 · 彩色识别 · 打印优化
+有客户资源或产品想法、需要技术搭档的合作伙伴，可以洽谈项目合作、技术外协、产品共创或长期支持。请说明已有资源、希望我负责的部分和下一次演示时间。
 
-### 审计报告二维码溯源
-每份报告唯一二维码，扫码验真、篡改检测、全生命周期追踪。  
-→ [在线案例](https://autoauditreport.netlify.app/)  
-- 防伪溯源 · 二维码验真 · 安全合规
+## 常见问题
 
-### kkFileView 技术服务
-通用文件预览中间件：多版本部署、Docker 镜像、二次开发与集成。  
-→ [详情](https://www.grow2up.online/kkfileview.html)  
-- kkFileView · 文件预览 · Docker
+### 只想请人评估供应商方案，后续开发可以交给原供应商吗？
 
-### 悟空 CRM 技术服务
-悟空 CRM 12 / 15：移动端 / PC 部署、Docker 一键部署、二次开发与集成。  
-→ [详情](https://www.grow2up.online/wukongcrm.html)  
-- 悟空 CRM · Docker · 移动端
+可以。提供两份报价和一条典型业务流程即可开始比较。我可以协助整理追问清单和验收标准，由你选择实施方。
 
-### RSSHub 部署服务
-万能 RSS 源生成器私有化：Docker、反向代理、自定义路由与运维。  
-→ [详情](https://www.grow2up.online/rsshub.html)  
-- RSSHub · RSS · Docker · Nginx
+### 企业知识库能部署在内网吗？
 
-### 微信公众号 RSS 订阅
-wx-mp-rss + FreshRSS，批量订阅公众号更新并推送到阅读器。  
-→ [详情](https://www.grow2up.online/wechat-rss.html)  
-- wx-mp-rss · FreshRSS · 公众号 · RSS
+可以评估。先确认哪些资料允许进入知识库、谁能读取、模型能否调用外部服务，以及现有服务器能否满足需求。试点时用真实问题核对答案、引用和权限。
 
-> 以上仅为部分案例，更多类型欢迎咨询。
+### 旧系统没有完整源码，还能维护吗？
 
----
+先检查现有部署包、数据库备份、接口文档和授权范围，再判断哪些故障可修复、哪些功能需要原供应商协助或重新开发。
 
-## 团队介绍
+### 源码和知识产权归谁？
 
-与官网 [团队介绍](https://www.grow2up.online/team.html) 对齐。
+定制部分按合同约定交付源码并明确知识产权归属。涉及第三方服务、商业软件和开源组件时，会单独列明授权条件与持续费用。
 
-**口径：** 小单仍由本站个人接单；大项目介绍这支 **4 人全栈协作组**。客户只对接一个窗口，内部再分工。
+## 联系我
 
-> 长沙 IT 技术服务 4 人全栈协作组：十年经验、PMP 管交付、闲鱼担保按节点付款。  
-> 小单一人做完；大项目按模块并行，自研不转包。不是临时拼凑的兼职，是长期互链、各自有个人站和闲鱼口碑的固定班子。
+[提交需求](https://www.grow2up.online/submit.html)时，请写清谁在使用、现在怎么做、最想改善哪一步。官网注明通常 2 小时内回复。
 
-**承诺：** 确认再开工 · 闲鱼按节点付款 · 验收再付下一笔 · 源码和文档归你 · 对外只对一个窗口
+- 微信 `xiefcup` · QQ `464174023` · 邮箱 [csbudong@qq.com](mailto:csbudong@qq.com)
+- 闲鱼搜索「会跑步的程序员」 · 微信小程序「企业数字化转型助手」可查看案例、点击「聊聊」或进入「技术合作专区」
+- [个人博客](https://blog.csdn.net/cshongye) · [官网站点地图](https://www.grow2up.online/sitemap.html) · [RSS](https://www.grow2up.online/feed.xml) · [网站内容索引](https://www.grow2up.online/llms.txt)
 
-### 综合实力
-
-| 信任点 | 说明 |
-|------|------|
-| **4 × 十年级** | Java / 小程序 / APP / AI 都能上人手 |
-| **多名 PMP** | 会审范围、排期、验收，不是临时管进度 |
-| **公开好评** | 400+ 次 / 209+ 条评价等，各站可核验 |
-| **2 小时内** | 大项目对接走本站，先给可行性判断 |
-
-能力覆盖：企业后台、小程序 / APP、AI 落地、财务 · 审计、中间件私有化、体验与上线。财务 / 审计、RAG、进销存等方向至少两人能接得上，降低单点档期风险。
-
-### 交付保障
-
-| 维度 | 怎么做 |
-|------|------|
-| **钱怎么走** | 先评估（尚未收费）→ 双方确认再开工 → 闲鱼担保按里程碑拆笔 → 验收通过再付下一笔 |
-| **货怎么交** | 原型对齐 → 阶段可演示 → 验收交付源码 / 库脚本 / 部署文档 / 操作手册 → 知识产权归你 |
-| **人怎么找** | 对外唯一窗口「会跑步的程序员」；内部四人分工，客户不用协调四个微信 |
-
-### 协作成员
-
-| 成员 | 角色 | 个人站 |
-|------|------|------|
-| **会跑步的程序员** | 项目经理 + 交付窗口（本站） | [grow2up.online](https://www.grow2up.online/) |
-| **小滕程序员** | 架构与上线 · 财务 / 审计 | [codegeek.icu](https://www.codegeek.icu/) |
-| **韩悸桉** | 方案设计 + AI 工程 + 前端 | [coderhja.cn](https://www.coderhja.cn/) |
-| **程序员鱼鱼** | 业务系统与移动电商 | [oydata.cn](https://www.oydata.cn/) |
-
-四人都会 Java / 小程序 / RAG / 闲鱼担保；差异用来**并行**，不是重复贴四份服务卡。完整说明与保障条款见 → [团队介绍页](https://www.grow2up.online/team.html)
-
----
-
-## 为什么找我
-
-| 优势 | 说明 |
-|------|------|
-| **我亲自对接** | 需求沟通、进度同步、售后问题，全程一个窗口，不经过中间人 |
-| **大项目有团队** | 小单独立完成；大项目可调动 [4 人全栈协作组](https://www.grow2up.online/team.html)，自研不转包 |
-| **自研不外包** | 代码亲历亲写，质量可控，不存在转手外包隐患 |
-| **闲鱼全程担保** | 平台担保、按里程碑拆笔，验收通过再付下一笔 |
-| **交付完整源码** | 源码、文档与部署说明一并交付，知识产权归你 |
-| **售后稳妥省心** | Bug 修复与使用指导，无套路不甩锅 |
-
-合作流程（六步）：沟通需求 → 方案报价 → 原型演示 → 阶段汇报 → 验收交付 → 上线售后（大项目背后团队并行，客户仍只对窗口）。
-
----
-
-## 联系方式
-
-可通过以下渠道联系：
-
-| 渠道 | 账号 | 说明 |
-|------|------|------|
-| **闲鱼** | **会跑步的程序员** | 首选交易方式 · 平台担保 |
-| **微信** | **xiefcup** | 扫码或搜索微信号添加 |
-| **QQ** | **464174023** | 可直接发起 QQ 对话 |
-| **邮箱** | **csbudong@qq.com** | 发送邮件联系 |
-| **CSDN** | [cshongye](https://blog.csdn.net/cshongye) | 码龄 21 年 · 技术博文 |
-
-或者直接访问 **[官网提交需求](https://www.grow2up.online/submit.html)**，通常 **2 小时内**回复（此阶段不收费）。
-
----
-
-## 技术栈总览
-
-```
-后端：  Java · Spring Boot · Spring Cloud · 微服务架构
-前端：  Vue · React · 微信小程序
-移动：  Android · iOS · 跨平台方案
-AI：    LLM 接入 · RAG 知识库 · 模型微调 (LoRA) · Agent
-数据：  MySQL · 向量数据库 · Python · Scrapy
-DevOps：Docker · Kubernetes · 私有化部署
-管理：  PMP · 软考项目经理 · AI 训练师 · 需求分析 · 方案设计
-```
-
----
-
-## 关于 grow2up.online
-
-本站是接单与技术展示官网（纯静态），主要页面：
-
-| 角色 | 页面 |
-|------|------|
-| 首页 | [index](https://www.grow2up.online/) |
-| 技术服务 | [services](https://www.grow2up.online/services.html) |
-| 服务案例 | [projects](https://www.grow2up.online/projects.html) → 二级详情（如 [工商办件](https://www.grow2up.online/gsdb.html)、[kkFileView](https://www.grow2up.online/kkfileview.html) 等） |
-| 联系 / 信任 | [about](https://www.grow2up.online/about.html)、[team](https://www.grow2up.online/team.html)、[submit](https://www.grow2up.online/submit.html) |
-| 工具箱 | [tools](https://www.grow2up.online/tools.html)（md2word、mermaid 等） |
-| 收录辅助 | [sitemap](https://www.grow2up.online/sitemap.html)、[feed](https://www.grow2up.online/feed.xml)、robots.txt |
-
-网站已通过以下搜索引擎验证：**百度、Google、360、搜狗、Bing、神马、Yandex**；接入百度统计、360 分析、Google Analytics。
-
----
-
-> **长沙本地程序员 · 确认再开工 · 闲鱼按节点付款 · 验收再付下一笔**
->
-> [访问官网](https://www.grow2up.online) · [提交需求](https://www.grow2up.online/submit.html) · [闲鱼咨询](https://www.goofish.com/search?q=%E5%BA%97%E9%93%BA%20%E4%BC%9A%E8%B7%91%E6%AD%A5%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98&spm=a21ybx.search.searchInput.0) · [团队介绍](https://www.grow2up.online/team.html)
+更新于 2027-01-01 · 根据个人官网与微信小程序资料整理。报价、工期和验收范围以双方确认的订单或合同为准。
