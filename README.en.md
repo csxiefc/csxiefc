@@ -2,11 +2,15 @@
 
 [中文](./README.md) · [Website](https://www.grow2up.online/) · [Services](https://www.grow2up.online/services.html) · [Projects](https://www.grow2up.online/projects.html) · [Send a brief](https://www.grow2up.online/submit.html)
 
+<img src="./images/running-programmer.jpg" alt="Running Programmer in running gear on a wooded trail" width="128" align="right">
+
 **An IT consultant you can work with directly**
 
 I’m the developer behind 会跑步的程序员 (Running Programmer). Based in Changsha, Hunan, I have over 20 years of IT experience, including 10 years in full-stack development. I help small and medium-sized businesses evaluate vendors, choose software, build custom systems, put AI to work and maintain existing applications. I meet clients in Changsha and work remotely across China.
 
 > **Patience on the trail, follow-through at work.** Running is a long-standing habit of mine. On a project, I make sure you know what comes next, how to check the work and whom to call after launch.
+
+<br clear="all">
 
 ## How can I help if you have no in-house IT lead?
 
@@ -34,6 +38,21 @@ Book a one-off review or bring me in monthly for vendor discussions, system revi
 In this private knowledge base, staff can ask several questions in a single message. The system answers each part and links it to passages in internal business documents. Staff can open each citation and flag inaccuracies or omissions.
 
 A 16-second anonymized demo in the WeChat Mini Program 企业数字化转型助手 shows one query returning three sources. Look for 口腔医疗器械企业知识库. The source count is specific to that example. The tool supports internal document lookup. Medical decisions remain with qualified professionals.
+
+<p align="center">
+  <a href="./images/dental-kb-question.jpg"><img src="./images/dental-kb-question.jpg" width="205" alt="Ask a question in everyday language"></a>
+  <a href="./images/dental-kb-answer.jpg"><img src="./images/dental-kb-answer.jpg" width="205" alt="Read the answer in sections"></a>
+  <a href="./images/dental-kb-sources.jpg"><img src="./images/dental-kb-sources.jpg" width="205" alt="Check the three cited sources"></a>
+  <a href="./images/dental-kb-feedback.jpg"><img src="./images/dental-kb-feedback.jpg" width="205" alt="Rate accuracy and completeness"></a>
+</p>
+
+Ask a question → Read the answer → Check sources → Give feedback. Select any screenshot to enlarge it.
+
+### How do quality managers spot overdue issues?
+
+The [QMS dashboard](https://www.grow2up.online/qms.html) helps quality managers track open issues, overdue actions and closure rates. Figures shown are sample data.
+
+![QMS dashboard showing outstanding issues and quality loss trends](./images/qms-dashboard.jpg)
 
 ### More projects and workflows
 

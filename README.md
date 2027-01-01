@@ -2,11 +2,15 @@
 
 [English](./README.en.md) · [个人官网](https://www.grow2up.online/) · [技术服务](https://www.grow2up.online/services.html) · [项目案例](https://www.grow2up.online/projects.html) · [提交需求](https://www.grow2up.online/submit.html)
 
+<img src="./images/running-programmer.jpg" alt="会跑步的程序员身穿跑步装备，站在林间步道上" width="128" align="right">
+
 **你身边的 IT 技术顾问**
 
 你好，我是「会跑步的程序员」（Running Programmer），在湖南长沙做 IT，有 20 多年从业经验，其中 10 年从事全栈开发。我帮中小企业选软件、评估供应商方案、定制业务系统、落地 AI 应用，也接手已有系统，提供长期技术支持。长沙可以约面谈，全国可远程协作。
 
 > **跑步有耐心，做事有交代。** 跑步是我长期坚持的爱好。做项目时，我也习惯把下一步说清楚，让你知道进展如何、怎样验收、上线后找谁。
+
+<br clear="all">
 
 ## 公司没有专职 IT 负责人，可以找我做什么？
 
@@ -34,6 +38,21 @@
 在这个私有知识库项目中，员工一次提问可能包含多个问题。系统分段作答，并把回答关联到内部业务资料中的原文片段。员工可以逐条打开引用，反馈回答是否准确、完整。
 
 微信小程序「企业数字化转型助手」的「口腔医疗器械企业知识库」案例中，16 秒脱敏录屏展示了一次提问返回 3 条知识来源的过程。该数字只描述这次演示。知识库供员工内部查阅，医疗问题由专业人员判断。
+
+<p align="center">
+  <a href="./images/dental-kb-question.jpg"><img src="./images/dental-kb-question.jpg" width="205" alt="员工用日常语言向知识库提问"></a>
+  <a href="./images/dental-kb-answer.jpg"><img src="./images/dental-kb-answer.jpg" width="205" alt="查看按问题分段生成的回答"></a>
+  <a href="./images/dental-kb-sources.jpg"><img src="./images/dental-kb-sources.jpg" width="205" alt="打开引用面板核对三条知识来源"></a>
+  <a href="./images/dental-kb-feedback.jpg"><img src="./images/dental-kb-feedback.jpg" width="205" alt="反馈回答的准确性与完整性"></a>
+</p>
+
+提问 → 查看分段回答 → 核对原文 → 反馈回答质量。点击截图可放大查看。
+
+### 质量经理如何发现超期问题？
+
+[QMS 质量经理看板](https://www.grow2up.online/qms.html)按时间范围汇总未闭环问题、超期问题和闭环率，方便负责人安排跟进。图中数据仅作演示。
+
+![QMS 质量经理看板展示问题处理进度与质量损失趋势](./images/qms-dashboard.jpg)
 
 ### 更多项目与业务流程
 
